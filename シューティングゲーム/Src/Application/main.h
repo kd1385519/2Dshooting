@@ -53,7 +53,7 @@ public:
 		static Application Instance;
 		return Instance;
 	}
-	int test = 0;
+	
 };
 
 // 簡単にアクセスできるようにするためのマクロ
